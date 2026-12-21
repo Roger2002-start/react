@@ -513,7 +513,51 @@ footer > p {
     }
 }
 
+.cv-section {
+    text-align: center;
+    padding: 50px 20px;
+}
 
+.cv-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cv-button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cv-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+.cv-button.view {
+    background: #333;
+}
+
+.cv-btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cv-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
 
 
 
